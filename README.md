@@ -1,5 +1,7 @@
 # Continual Learning
 
+When data arrive in a sequence, a learner must decide what to retain and what to change. The comparisons depend on whether old examples can be stored, task boundaries are known and earlier tasks are tested again.
+
 ## Learning settings and objectives
 
 - **Task-, domain- and class-incremental learning** - Task-incremental evaluation supplies task identity; domain-incremental learning keeps the output task under changing inputs; class-incremental learning distinguishes all seen classes. Compare within matching protocols. [van de Ven and Tolias 2019](<https://arxiv.org/abs/1904.07734> "Three scenarios for continual learning; arXiv").
